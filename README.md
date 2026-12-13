@@ -16,12 +16,13 @@ Download `train.csv`, `test.csv` and `sample_submission.csv` into `flight_data/`
 ```
 flight_data/      raw Kaggle CSVs (not in git)
 notebooks/
+  preprocessing.py              shared data cleaning: prep()
+  evaluation.py                 shared model scoring: evaluate()
   01_eda.ipynb                  exploratory data analysis
   02_linear_models.ipynb        linear regression, perceptron, logistic regression
   03_nonlinear_models.ipynb     KNN, SVM, trees, random forest, AdaBoost
   04_unsupervised.ipynb         PCA, k-means
   05_survey_and_fairness.ipynb  survey length analysis, subgroup fairness
-src/              shared code (preprocessing)
 figures/          saved plots for the report
 submissions/      Kaggle submission files
 report/           slides and write-up
