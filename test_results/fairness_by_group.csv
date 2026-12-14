@@ -1,0 +1,14 @@
+feature,group,passengers,satisfied rate,AUC,accuracy,precision,recall,f1_score
+all,all test passengers,139927,0.444,0.956,0.923,0.925,0.9,0.912
+Gender,Female,69499,0.437,0.958,0.925,0.924,0.902,0.913
+Gender,Male,70428,0.45,0.955,0.921,0.925,0.897,0.911
+Age group,under 30,41311,0.275,0.939,0.917,0.897,0.789,0.84
+Age group,30-49,63260,0.511,0.955,0.921,0.926,0.92,0.923
+Age group,50+,35356,0.52,0.958,0.932,0.937,0.932,0.935
+Customer Type,Loyal Customer,115440,0.494,0.957,0.926,0.932,0.917,0.924
+Customer Type,disloyal Customer,24487,0.204,0.918,0.909,0.83,0.698,0.758
+Type of Travel,Business travel,99207,0.586,0.952,0.919,0.925,0.938,0.931
+Type of Travel,Personal Travel,40720,0.097,0.82,0.933,0.925,0.336,0.493
+Class,Business,68445,0.725,0.932,0.928,0.932,0.97,0.951
+Class,Eco,65438,0.167,0.897,0.919,0.877,0.601,0.713
+Class,Eco Plus,6044,0.242,0.918,0.91,0.879,0.729,0.797

@@ -1,4 +1,4 @@
 ,accuracy,precision,recall,F1,AUC,fit time (s)
-Logistic regression,0.8779,0.8746,0.846,0.86,0.9201,0.7858
-Linear regression,0.8726,0.8643,0.8455,0.8548,0.918,0.1145
-Perceptron,0.833,0.8064,0.8204,0.8133,0.8953,0.394
+Logistic regression,0.878,0.8747,0.846,0.8601,0.9203,0.8818
+Linear regression,0.8726,0.8645,0.8453,0.8548,0.9182,0.3191
+Perceptron,0.7721,0.7476,0.7341,0.7408,0.8317,0.8606
