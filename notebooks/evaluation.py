@@ -10,11 +10,11 @@ def evaluate(model, X_train, y_train, X_val, y_val):
     fit_seconds = time.perf_counter() - start
 
     if hasattr(model, "predict_proba"):
-        score, cutoff = model.predict_proba(X_val)[:, 1], 0.5   # probability of satisfied
+        score, cutoff = model.predict_proba(X_val)[:, 1], 0.5
     elif hasattr(model, "decision_function"):
-        score, cutoff = model.decision_function(X_val), 0.0     # e.g. SVM, perceptron: signed distance to the boundary
+        score, cutoff = model.decision_function(X_val), 0.0
     else:
-        score, cutoff = model.predict(X_val), 0.5               # e.g. LinearRegression: raw score
+        score, cutoff = model.predict(X_val), 0.5
     pred = (score > cutoff).astype(int)
 
     return {

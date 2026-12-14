@@ -15,8 +15,6 @@ def Xy_splitting(df, TARGET=TARGET):
 
 def prep(df, CAT_COLS=CAT_COLS, DROP_COLS=DROP_COLS, TARGET=TARGET):
     """Turn a raw train or test CSV into model-ready features.
-
-    Drops DROP_COLS, one-hot encodes CAT_COLS and turns the target (if present) into 0/1.
     """
     df = df.drop(columns=DROP_COLS)
     if TARGET in df.columns:
